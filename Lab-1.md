@@ -1,0 +1,3 @@
+Hello!
+
+Lab 1 was just a couple of paragraphs about the various roles one can take when working in cybersecurity followed by a basic question regarding the roles covered. Cyber security is divided into offensive and defensive roles. A common offensive role is the penetration tester. Penetration testers use their knowledge and skills to find vulnerabilities in a network and to see what happens when those vulnerabilities are exploited. A primary defensive role is that of the security analyst, whos job is to monitor systems and detect attacks. If an attack is detected, specialists such as incident responders and malware analysts can be employed for correction and analysis of the attack.
