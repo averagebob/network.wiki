@@ -1,0 +1,1 @@
+This lab took us through the basics of an OSINT investigation and introduced us to a variety of OSINT tools and learning resources. The first tasks allowed us to develop our skills, while the the final question asked us to implement the knowledge we acquired.
